@@ -1,4 +1,5 @@
-# Automated Log Parser & Timestamp Analysis Tool
+# Automated-Log-Analysis-Test-Validation-Framework
+
 
 ## 📌 Overview
 This project is a QA automation utility built in Python that analyzes application log files, extracts relevant event logs based on query filters, and performs datetime parsing and transformations for debugging and test analysis.
